@@ -1,5 +1,7 @@
 # deps
 node_modules/
+# build output
+dist/
 .idea
 .env.local
 .env
