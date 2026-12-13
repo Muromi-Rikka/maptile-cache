@@ -4,7 +4,7 @@
 
 ## Overview
 
-MapTile Cache sits between your application and map tile providers. It fetches tiles on first request, stores them in S3, and keeps hot tiles in an in-memory LRU cache for fast subsequent reads. Add new providers by editing a JSON file — no code changes required.
+**MapTile Cache** is a map tile cache with S3 storage, an in-memory LRU, and multi-source configuration. It sits between your application and the tile providers: the first request for a tile is fetched upstream and written to S3, while hot tiles stay in the in-memory LRU for fast subsequent reads. Add new providers by editing a JSON file — no code changes required.
 
 ```
 Your App → MapTile Cache → [L1 Memory] → [L2 S3] → Tile Provider
@@ -232,4 +232,8 @@ No code changes needed — the service reads config at startup.
 
 ## License
 
-[Apache-2.0](LICENSE)
+Apache-2.0 — see [LICENSE](LICENSE) for details.
+
+## Links
+
+- [Issues](https://github.com/Muromi-Rikka/maptile-cache/issues)

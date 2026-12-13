@@ -2,8 +2,12 @@
   "name": "maptile-cache",
   "type": "module",
   "version": "1.2.1",
-  "description": "A high-performance map tile caching service with multi-source support, built with TypeScript and Hono",
-  "author": "Muromi-Rikka",
+  "description": "Map tile cache with S3 storage, an in-memory LRU, and multi-source configuration.",
+  "author": {
+    "name": "Rikka",
+    "email": "admin@rikka.cc",
+    "url": "https://github.com/Muromi-Rikka"
+  },
   "license": "Apache-2.0",
   "homepage": "https://github.com/Muromi-Rikka/maptile-cache#readme",
   "repository": {
