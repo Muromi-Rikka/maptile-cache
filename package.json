@@ -31,7 +31,7 @@
   ],
   "main": "src/server.ts",
   "engines": {
-    "bun": ">=1.4.5"
+    "bun": ">=1.5.0"
   },
   "scripts": {
     "dev": "bun run --hot src/server.ts",
@@ -50,7 +50,7 @@
   },
   "devDependencies": {
     "@renton/eslint-config": "^2.1.0",
-    "@types/bun": "^1.4.5",
+    "@types/bun": "^1.5.0",
     "@types/node": "^25.9.13",
     "eslint": "^10.17.0",
     "jiti": "^2.7.0"
